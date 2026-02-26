@@ -1,0 +1,55 @@
+body{
+    font-family: Georgia , sans-serif;
+    margin: 20px;
+}
+.profile-image{
+    border-radius: 50%;
+    border: 3px solid #F3F1EB;
+    width: 150px;
+   
+     
+}
+.name{
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f2a44;
+
+}
+.font{
+    font-size: 16px;
+    color: #333;
+}
+.location{
+    font-size: 14px;
+    color: #444;
+}
+.email{
+    color:#707070;
+    font-size: 12px;
+}
+.phone {
+  font-size: 14px;
+  margin: 5px 0;
+  color: #2b5876;
+}
+h3, h4, h5, p{
+    margin: 14px 0;
+}
+.card{ 
+    width: 400px;
+    background-color: #C3D2DE;
+    color: #2b2839;
+    border-bottom: 6px solid #554436;
+    border-radius: 15px;
+    margin:0 auto;
+    padding: 25px;
+    display:flex;
+    justify-content: space-around;  
+    text-align: center;
+   box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+   transition: 0.3s;
+}
+.card:hover {
+   transform: translateY(-5px);
+   transition: 0.3s;
+}
